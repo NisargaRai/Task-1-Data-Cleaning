@@ -1,0 +1,11 @@
+DATA CLEANING SUMMARY
+
+• Loaded the Netflix Movies and TV Shows dataset.
+• Checked for missing values.
+• Replaced missing values with "Unknown".
+• Identified and removed duplicate rows.
+• Renamed all column names to lowercase with underscores.
+• Standardized text values for consistency.
+• Converted the 'date_added' column to datetime format.
+• Verified data types.
+• Exported the cleaned dataset as cleaned_netflix_titles.csv.
